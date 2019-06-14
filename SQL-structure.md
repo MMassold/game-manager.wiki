@@ -1,6 +1,6 @@
 **gamelib.db**
 
-a _games table_ with:
+a _game table_ with:
 - **Title** varchar(255)
 - **TitleID** int
 - **Platform** another table
