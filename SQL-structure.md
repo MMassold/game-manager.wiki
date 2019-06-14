@@ -1,18 +1,18 @@
 **gamelib.db**
 
 a _game table_ with:
-- **Title** varchar(255)
-- **TitleID** int
-- **Platform** another table
-- **Date added** date
-- **Date finished** date
-- **Status** another table
+- **title** varchar(255)
+- **titleID** int
+- **platform** another table
+- **date added** date
+- **date finished** date
+- **status** another table
 
 a _platform table_ with:
-- **Platform** varchar(255)
-- **PlatformID** int
-- **LogoPath** varchar(1024)
+- **platform** varchar(255)
+- **platformID** int
+- **logo_path** varchar(1024)
 
 a _status table_ with:
-- **Status** varchar(255)
-- **StatusID** int
+- **status** varchar(255)
+- **statusID** int
